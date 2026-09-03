@@ -1,0 +1,268 @@
+body {
+    background-color: #F7F4F0;
+    color: #3F3A38;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+}
+h1 {
+    color: #5E5366;
+    font-family: Georgia, serif;
+    text-align: center;
+    padding: 15px;
+    font-size: 45px;
+    margin: 15px;
+}
+h2 {
+    color: #6B6075;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    text-align: center;
+}
+h3 {
+    color: #6B6075;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: normal;
+    text-align: center;
+    margin: 20px 0;
+}
+p {
+    max-width: 700px;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+a {
+    color: #5E5366;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: 0.4s;
+}
+a:hover {
+    color: #9A7F9F;
+    background-color:#EDE7E2;
+    border-radius: 8px;
+    padding: 8px;
+}
+nav {
+    text-align: center;
+    padding: 18px;
+}
+.conteudo-lateral {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+.conteudo-lateral img {
+    border-radius: 15px;
+}
+.conteudo-lateral a img {
+    width: 300px;
+}
+.conteudo-lateral > div:last-child img {
+    width: 400px;
+}
+.caixa-video {
+    background-color: #EDE7E2;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+.caixa-imagem {
+    background-color: #EDE7E2;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+footer{
+    margin-top:20px;
+    padding: 10px;
+    background-color:#caa9cf;
+    text-align:center;
+    border-radius: 8px;
+}
+.musica {
+    background-color: #EDE7E2;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    max-width: 700px;
+    margin: 40px auto;
+}
+form {
+    max-width: 400px;
+    margin: 40px auto;
+    text-align: left;
+    background-color: #EDE7E2;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+form input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 15px;
+    box-sizing: border-box;
+    border: 1px solid #D8C3B5;
+    border-radius: 8px;
+}
+.login {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #EDE7E2;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+.login form {
+    margin-top: 30px;
+}
+.login input {
+    width: 250px;
+    padding: 10px;
+    border: 1px solid #D8C3B5;
+    border-radius: 10px;
+}
+.login button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #C9C1D9;
+    color: #3F3A38;
+    cursor: pointer;
+}
+.tabelas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+}
+.tabela table {
+    border-collapse: collapse;
+    background-color: #EDE7E2;
+}
+.tabela td {
+    border: 1px solid #D8C3B5;
+    padding: 12px 20px;
+}
+.tabela th {
+    background-color: #D8C3B5;
+}
+.video {
+    text-align: center;
+    margin: 40px auto;
+}
+.video img {
+    width: 400px;
+    border-radius: 15px;
+}
+.montar-rotina {
+    text-align: center;
+    margin: 40px auto;
+}
+.montar-rotina input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #D8C3B5;
+    border-radius: 8px;
+}
+.informacoes {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin: 40px auto;
+}
+.informacoes div {
+    background-color: #EDE7E2;
+    padding: 20px 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+.informacoes h2 {
+    margin-top: 0;
+}
+.informacoes li {
+    margin: 10px 0;
+}
+.feedback-form {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #EDE7E2;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+.feedback-form input[type="text"]
+.feedback-form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #D8C3B5;
+    border-radius: 8px;
+}
+.feedback-form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #D8C3B5;
+    border-radius: 8px;
+    resize: vertical;
+}
+.feedback-form button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #C9C1D9;
+    color: #3F3A38;
+    cursor: pointer;
+}
+.rotina-form {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #EDE7E2;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+.rotina-form label {
+    display: block;
+    margin: 15px 0 5px;
+}
+.rotina-form input {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #D8C3B5;
+    border-radius: 8px;
+}
+.rotina-form button {
+    margin-top: 20px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 10px;
+    background-color: #C9C1D9;
+    color: #3F3A38;
+    cursor: pointer;
+}
+.rotina-tabela {
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #EDE7E2;
+}
+.rotina-tabela th,
+.rotina-tabela td {
+    border: 1px solid #D8C3B5;
+    padding: 12px 25px;
+}
+.rotina-tabela th {
+    background-color: #D8C3B5;
+}
